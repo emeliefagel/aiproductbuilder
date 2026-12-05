@@ -710,6 +710,18 @@ export const phases: Phase[] = [
         text: "**Lesson learned:** Don’t overcomplicate things!",
         by: "Emelie Fågelstedt",
       },
+      {
+        text: "**Fråga vad människor faktiskt gör.** Be dem berätta hur de löste problemet senast. Följ upp med en konkret handling, som att boka ett test, göra en introduktion eller betala.",
+        by: "Amalia Berglöf",
+      },
+      {
+        text: "**Lansera tidigt och se vad som får fäste.** I Almedalen väckte eventlistan intresse och fick Amalia att tänka om kring Crewcial. För att träffa rätt personer behövde användarna först hitta rätt rum.",
+        by: "Amalia Berglöf",
+      },
+      {
+        text: "**Ett produktbygge kan öppna dörrar.** Crewcial gav Amalia ett konkret sätt att visa att hon förstod techcommunityt och kunde bygga kring ett behov. Den erfarenheten bidrog till att hon fick rollen på Teknikkvinnor.",
+        by: "Amalia Berglöf",
+      },
     ],
     steps: [
       "Bestäm vad din version är redo för.",
@@ -718,6 +730,7 @@ export const phases: Phase[] = [
       "Planera ägarskap och nästa steg.",
     ],
     tasks: [
+      "Svara på: **Vad skulle du be en användare att göra för att se om din lösning är värdefull för dem?** (fråga från Amalia Berglöf)",
       "Fyll i **Would you ship it?** nedan.",
       "Skriv tre meningar om **varför du byggde produkten**. Det är början på din story.",
       "Bestäm **ett ställe** där du delar ditt bygge den här veckan.",
