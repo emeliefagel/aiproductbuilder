@@ -728,6 +728,7 @@ export const phases: Phase[] = [
       "Välj vad du vill mäta när produkten är live.",
       "Dela bygget publikt och samla feedback.",
       "Planera ägarskap och nästa steg.",
+      "Gör en plan för de kommande 30 dagarna.",
     ],
     tasks: [
       "Svara på: **Vad skulle du be en användare att göra för att se om din lösning är värdefull för dem?** (fråga från Amalia Berglöf)",
@@ -737,6 +738,33 @@ export const phases: Phase[] = [
       "Be ditt AI-verktyg att **kontinuerligt testa produkten** när du gör ändringar, så att inget går sönder.",
     ],
     resources: [
+      {
+        title: "Min plan för de kommande 30 dagarna",
+        by: "30-dagarscanvas",
+        blocks: [
+          {
+            type: "p",
+            text: "Utgå från testerna och feedbacken på slutdemon. Planera hur produkten ska nå användare och utvecklas vidare.",
+          },
+          {
+            type: "table",
+            head: ["Ruta", "Frågor att besvara"],
+            rows: [
+              ["**Det här tar jag med mig**", "Vilken lärdom från testerna eller demon påverkar vad du gör härnäst?"],
+              ["**Spridning eller intern pilot**", "Vem ska börja använda produkten? Hur når du dem eller får in den i deras arbetssätt?"],
+              ["**Fortsatt utveckling**", "Vad behöver du testa, förbättra eller bygga vidare på? Vad behöver vara på plats för att användarna ska komma igång?"],
+              ["**Första steg och ansvar**", "Vad gör du först, och senast när? Vem tar initiativet och vem behöver vara med?"],
+              ["**Uppföljning**", "Hur ser du om produkten används och hjälper? När följer du upp, och vad tittar du på?"],
+            ],
+          },
+          {
+            type: "copy",
+            label: "Kopiera planen som text",
+            text: "Min plan för de kommande 30 dagarna\nProdukt:\n\nDet här tar jag med mig:\n\nSpridning eller intern pilot (vem, och hur når jag dem?):\n\nFortsatt utveckling (vad testar, förbättrar eller bygger jag?):\n\nFörsta steg och ansvar (vad, senast när, vem?):\n\nUppföljning (när, och vad tittar jag på?):",
+          },
+          { type: "download", label: "30-dagarscanvas", file: "/material/30-dagarscanvas.pdf", note: "PDF · 1 sida · A4 liggande" },
+        ],
+      },
       {
         title: "Growth framework",
         by: "Emelie Fågelstedt",
@@ -822,6 +850,7 @@ export const phases: Phase[] = [
       "Någon äger produkten, kostnaderna och supporten",
       "Jag har dokumenterat nog för att någon annan ska kunna ta över",
       "Jag har uppdaterat min PRD",
+      "Jag har fyllt i min 30-dagarsplan",
     ],
   },
 ];
@@ -853,6 +882,7 @@ export const downloads = [
   { label: "Säkerhetsprompt att testa med din produkt", file: "/material/sakerhetsprompt.pdf", phase: "Validate" },
   { label: "Checklista över behov av underlag och tillgångar", file: "/material/checklista-underlag-och-tillgangar.pdf", phase: "Build" },
   { label: "Termer – AI-bygge", file: "/material/termer-ai-bygge.pdf", phase: "Build" },
+  { label: "30-dagarscanvas", file: "/material/30-dagarscanvas.pdf", phase: "Launch & Grow" },
 ];
 
 export const COURSE_URL = "https://www.berghs.se/kurs/ai-product-builder-professional-dagtid/";
