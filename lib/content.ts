@@ -711,15 +711,15 @@ export const phases: Phase[] = [
         by: "Emelie Fågelstedt",
       },
       {
-        text: "**Fråga vad människor faktiskt gör.** Be dem berätta hur de löste problemet senast. Följ upp med en konkret handling, som att boka ett test, göra en introduktion eller betala.",
+        text: "**Fråga vad människor faktiskt gör.** Be dem berätta hur de löste problemet senast, och be om en konkret handling.",
         by: "Amalia Berglöf",
       },
       {
-        text: "**Lansera tidigt och se vad som får fäste.** I Almedalen väckte eventlistan intresse och fick Amalia att tänka om kring Crewcial. För att träffa rätt personer behövde användarna först hitta rätt rum.",
+        text: "**Lansera tidigt och se vad som får fäste.** Det användarna fastnar för kan vara något annat än du trodde.",
         by: "Amalia Berglöf",
       },
       {
-        text: "**Ett produktbygge kan öppna dörrar.** Crewcial gav Amalia ett konkret sätt att visa att hon förstod techcommunityt och kunde bygga kring ett behov. Den erfarenheten bidrog till att hon fick rollen på Teknikkvinnor.",
+        text: "**Ett produktbygge kan öppna dörrar.** Det visar konkret att du förstår ett behov och kan bygga kring det.",
         by: "Amalia Berglöf",
       },
     ],
